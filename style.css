@@ -1,0 +1,127 @@
+body{
+    text-align:center;
+    font-family:monospace;
+    text-align:center;
+    font-size: larger;
+
+}
+#heading{
+    font-family:Georgia;
+    text-transform:uppercase;
+    color:rgba(196, 14, 14);
+    padding-top: clamp(3rem, 30vh, 80rem);
+    padding-bottom: clamp(3rem, 30vh, 80rem);
+    background-color: aquamarine;
+}
+#intro{
+    padding-top: clamp(3rem, 40vh, 80rem);
+    padding-bottom: clamp(3rem, 40vh, 80rem);
+    background-color: rgb(233, 205, 167);
+    font-size: larger;
+}
+#quiz{
+    position: relative;
+    padding-top: clamp(3rem, 40vh, 80rem);
+    padding-bottom: clamp(3rem, 40vh, 80rem);
+    background:rgb(214, 214, 156)
+}
+.traveller-option{
+    background:blueviolet;
+    
+    border-radius: 50px;
+    border:2px solid black;
+    width: 100px;
+    display:inline;
+    cursor:pointer;
+    margin-left:10px;
+    color:black;
+}
+#heart{
+    position: absolute;
+    height:10px;
+    mix-blend-mode:multiply; /*removes background of the hearts image*/
+    animation-name:big-heart;
+    animation-duration:4s; /*creates the animation- default is 0*/
+    animation-iteration-count: 4s;
+    left: 50%;
+    top: 30%;
+}
+@keyframes big-heart{
+    from{transform:translateX(center) translateY(center);opacity:1}
+    to{transform:scale(10); opacity:0}
+
+}
+.traveller-option:hover{
+background-color: rgb(132, 132, 166);
+}
+.traveller-option:active{
+background-color: red;
+}
+#correct-option:hover{
+background-color: rgb(132, 132, 166);
+}
+#correct-option:active{
+background-color: green;
+}
+#cost{
+    text-align:center;
+    background-color:chocolate;
+    padding-top: clamp(3rem, 40vh, 80rem);
+    padding-bottom: clamp(3rem, 40vh, 80rem);
+}
+#science{
+    text-align:center;
+    background-color:plum;
+    padding-top: clamp(3rem, 40vh, 80rem);
+    padding-bottom: clamp(3rem, 40vh, 80rem);
+    mix-blend-mode:multiply; 
+}
+#info{
+    background:black;
+    color:white;
+    margin-top: 40px;
+    margin-left:auto;
+    margin-right:auto;
+    width:fit-content;
+    text-align: center;
+    padding: 10px;
+}
+
+
+#dollar{
+    width:20px;
+    animation-name:move-dollar;
+    animation-duration:3s;
+    animation-fill-mode: both;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+}
+@keyframes move-dollar{
+    from{transform: translateX(-75px)}
+    to{transform: translateX(100px)}
+}
+#green{
+    height:100px;
+}
+#grey{
+    height:100px;
+    animation-name:grey-appear;
+    animation-duration:1.4s;
+}
+@keyframes grey-appear{
+    0%  { transform: translateX(-100%); opacity: 0.42; }  
+    100% { transform: translateX(0);     opacity: 1; }    
+}
+
+
+
+#eye{
+    height:200px;
+    mix-blend-mode:multiply; 
+}
+#exp{
+    text-align:center;
+    background-color:gold;
+    padding-top: clamp(3rem, 40vh, 80rem);
+    padding-bottom: clamp(3rem, 40vh, 80rem);
+}
